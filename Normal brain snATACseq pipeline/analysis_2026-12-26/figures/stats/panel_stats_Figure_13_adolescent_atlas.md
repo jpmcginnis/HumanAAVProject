@@ -2,158 +2,51 @@
 
 Source script: `build_figure13_adolescent_v13_2026-12-26.py` (Option B rebuild 2026-12-27)
 Source parquet: `nb_scored_adolescent_v13_2026-12-26.parquet`
+log2FC column: `log2FC_v2_cpm` (adolescent/fetal use CPM log2FC unbounded; the within-Aerts-SN bound is defined for adult Dopaminergic only)
 Classes (9): Astrocyte, Endothelial, Excitatory, Inhibitory, Microglia, Mural, OPC, Oligodendrocyte, Unclassified
 
-## Astrocyte  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
+## Astrocyte
+- n_eval median/max: 10.0/10  single_donor_leakage=False
+- distal peaks scored: 507,295
+- reliable / +sel / +strong: 7,696 / 5,856 / 819
 
-Resolved plan until failure:
+## Endothelial
+- n_eval median/max: 5.0/5  single_donor_leakage=False
+- distal peaks scored: 140,825
+- reliable / +sel / +strong: 10,280 / 3,401 / 1,652
 
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Astrocyte"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
+## Excitatory
+- n_eval median/max: 8.0/8  single_donor_leakage=False
+- distal peaks scored: 495,858
+- reliable / +sel / +strong: 19,127 / 16,524 / 2,117
 
-This error occurred with the following context stack:
-	[1] 'select'
-)
+## Inhibitory
+- n_eval median/max: 8.0/8  single_donor_leakage=False
+- distal peaks scored: 495,223
+- reliable / +sel / +strong: 3,855 / 3,071 / 151
 
-## Endothelial  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
+## Microglia
+- n_eval median/max: 10.0/10  single_donor_leakage=False
+- distal peaks scored: 485,590
+- reliable / +sel / +strong: 13,706 / 11,288 / 630
 
-Resolved plan until failure:
+## Mural
+- n_eval median/max: 1.0/1  single_donor_leakage=True
+- distal peaks scored: 89,013
+- reliable / +sel / +strong: 18,369 / 18,369 / 18,369
 
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Endothelial"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
+## OPC
+- n_eval median/max: 9.0/9  single_donor_leakage=False
+- distal peaks scored: 429,338
+- reliable / +sel / +strong: 2,648 / 2,114 / 194
 
-This error occurred with the following context stack:
-	[1] 'select'
-)
+## Oligodendrocyte
+- n_eval median/max: 10.0/10  single_donor_leakage=False
+- distal peaks scored: 520,999
+- reliable / +sel / +strong: 7,978 / 5,983 / 378
 
-## Excitatory  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Excitatory"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## Inhibitory  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Inhibitory"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## Microglia  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Microglia"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## Mural  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Mural"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## OPC  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "OPC"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## Oligodendrocyte  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Oligodendrocyte"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
-
-## Unclassified  — skipped (unable to find column "log2FC_v2_cpm_bounded"; valid columns: ["peak_idx", "major_class", "sum_fpc", "sum_cpm", "n_det", "tot_frag", "n_eval_donors", "mean_fpc", "mean_cpm", "patient_detection_rate", "width", "chrom", "start", "end", "peak_id", "nearest_gene", "peak_type", "dist_to_tss_signed", "width_mult", "strength_wn_v2", "cpm_wn_v2", "log2FC_v2_cpm", "log2FC_v2_raw", "log2FC_v2", "mean_fragments_per_cell", "single_donor_leakage_risk", "tie_break_hash", "strength_pct_v2", "spec_pct_v2", "aav_score_v2"]
-
-Resolved plan until failure:
-
-	---> FAILED HERE RESOLVING 'select' <---
-FILTER col("peak_type") == "distal"
-FROM
-  FILTER col("major_class") == "Unclassified"
-  FROM
-    Parquet SCAN [/Users/jpmcginnis1/Desktop/Normal cortex snATACseq atlas/scoring_v3_rescore_2026-12-26/parquets/nb_scored_adolescent_v13_2026-12-26.parquet]
-    PROJECT */30 COLUMNS
-    ESTIMATED ROWS: 3889226
-
-This error occurred with the following context stack:
-	[1] 'select'
-)
+## Unclassified
+- n_eval median/max: 5.0/5  single_donor_leakage=False
+- distal peaks scored: 223,026
+- reliable / +sel / +strong: 4,384 / 708 / 122
 
