@@ -1,0 +1,18 @@
+# macOS Finder metadata
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Office lock files
+~$*
+
+# Large data artifacts — kept on Zenodo / public S3, never in git
+*.parquet
+*.h5ad
+*.npz
+*.bed.gz
+*.fragments.tsv.gz

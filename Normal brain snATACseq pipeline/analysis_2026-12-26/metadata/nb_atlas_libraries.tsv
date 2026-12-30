@@ -1,0 +1,1159 @@
+cohort_slug	library_id	donor_id	obs_donor_id	obs_donor_id_col	n_cells	n_kept	included	track	included_reason	library_verified_date
+4dn-hippocampus	hc11	hc11	hc11	donor	615177	615177	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1134	hc1134	hc1134	donor	733371	733371	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1153	hc1153	hc1153	donor	560495	560495	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc12	hc12	hc12	donor	646334	646334	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1203	hc1203	hc1203	donor	709699	709699	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1216	hc1216	hc1216	donor	707333	707333	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1265	hc1265	hc1265	donor	709739	709739	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1271	hc1271	hc1271	donor	710910	710910	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc13344	hc13344	hc13344	donor	724160	724160	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc13394	hc13394	hc13394	donor	715549	715549	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc13414	hc13414	hc13414	donor	732236	732236	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc1745	hc1745	hc1745	donor	717570	717570	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc19	hc19	hc19	donor	696282	696282	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc212191	hc212191	hc212191	donor	665561	665561	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc26	hc26	hc26	donor	690081	690081	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc29	hc29	hc29	donor	660381	660381	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc35	hc35	hc35	donor	691057	691057	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc40	hc40	hc40	donor	720805	720805	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc46426	hc46426	hc46426	donor	730147	730147	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc4781	hc4781	hc4781	donor	720897	720897	YES	main	atlas: strictly_normal	2026-12-08
+4dn-hippocampus	hc5021	hc5021	hc5021	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc5087	hc5087	hc5087	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc5551	hc5551	hc5551	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc5579	hc5579	hc5579	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc5610	hc5610	hc5610	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc5614	hc5614	hc5614	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc6021	hc6021	hc6021	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc6052	hc6052	hc6052	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc69984	hc69984	hc69984	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc73	hc73	hc73	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc73787	hc73787	hc73787	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc76	hc76	hc76	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc77	hc77	hc77	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc78	hc78	hc78	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc8	hc8	hc8	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc81	hc81	hc81	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc9	hc9	hc9	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc935	hc935	hc935	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc937	hc937	hc937	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+4dn-hippocampus	hc98	hc98	hc98	donor	0	0	YES	main	atlas: strictly_normal (Ren 2026 aging hippocampus — hc* donor from GSE278576)	2026-12-08
+cxg-1-wang-kriegstein	ARK1	ARK1	ARK1		5266	5266	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK14	ARK14	ARK14		13352	13352	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK15	ARK15	ARK15		6088	6088	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK25	ARK25	ARK25		5520	5520	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK28	ARK28	ARK28		4947	4947	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK31	ARK31	ARK31		14767	14767	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK33	ARK33	ARK33		9874	9874	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK35	ARK35	ARK35		4814	4814	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	ARK5	ARK5	ARK5		4911	4911	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	GW27-2-7-18	GW27-2-7-18	GW27-2-7-18		2027	2027	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	HDBR-14584	HDBR-14584	HDBR-14584		5619	5619	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	HDBR-14831	HDBR-14831	HDBR-14831		10180	10180	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	HDBR-14834	HDBR-14834	HDBR-14834		4857	4857	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	HDBR-15020	HDBR-15020	HDBR-15020		3201	3201	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-1325	NIH-1325	NIH-1325		15487	15487	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-1671	NIH-1671	NIH-1671		11451	11451	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-4267	NIH-4267	NIH-4267		10426	10426	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-4341	NIH-4341	NIH-4341		15531	15531	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-4373	NIH-4373	NIH-4373		9631	9631	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-4392	NIH-4392	NIH-4392		13521	13521	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-4458	NIH-4458	NIH-4458		5613	5613	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-5162	NIH-5162	NIH-5162		16004	16004	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-5376	NIH-5376	NIH-5376		11001	11001	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-5554	NIH-5554	NIH-5554		15977	15977	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-5900	NIH-5900	NIH-5900		2327	2327	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-M1154	NIH-M1154	NIH-M1154		4367	4367	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-1-wang-kriegstein	NIH-M2837	NIH-M2837	NIH-M2837		5569	5569	NO	main	excluded: RNA-level CXG h5ad (ENSG var_names); peak-level counterpart at GSE162170 (Trevino 2021 Cell) — needs re-ingest from GEO FTP	2026-12-08
+cxg-2-veiga-adolescent	G133	G133	G133		11300	11300	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-2-veiga-adolescent	G168	G168	G168		28429	28429	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-2-veiga-adolescent	G206	G206	G206		9339	9339	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-2-veiga-adolescent	G228	G228	G228		11217	11217	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-2-veiga-adolescent	G243	G243	G243		9822	9822	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-2-veiga-adolescent	G249	G249	G249		18551	18551	NO	main	excluded: RNA-level CXG h5ad; HCA has fastq-only, no public peak matrices — cellranger-atac count required for recovery	2026-12-08
+cxg-3-braun-linnarsson	BRC2256	BRC2256	BRC2256		25166	25166	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	BRC2329	BRC2329	BRC2329		3093	3093	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	BRC2330	BRC2330	BRC2330		8275	8275	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	HDBR15777	HDBR15777	HDBR15777		47436	47436	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	HDBR15853	HDBR15853	HDBR15853		38532	38532	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	XDD395	XDD395	XDD395		7670	7670	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	XDD424	XDD424	XDD424		13568	13568	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+cxg-3-braun-linnarsson	XDD431	XDD431	XDD431		23045	23045	NO	main	excluded: Gene-level multiome h5ad (not peak-level); Braun 2023 Science is RNA+spatial only. Sister ATAC paper Mannens 2024 Nature at EGAD00001011300 is controlled-access BAMs with different donors — not recoverable	2026-12-08
+geo-GSE147672	scATAC_CTRL_CAUD_06_0615	scATAC_CTRL_CAUD_06_0615	scATAC_CTRL_CAUD_06_0615	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_CAUD_09_1589	scATAC_CTRL_CAUD_09_1589	scATAC_CTRL_CAUD_09_1589	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_CAUD_14_1018	scATAC_CTRL_CAUD_14_1018	scATAC_CTRL_CAUD_14_1018	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_HIPP_11_0393	scATAC_CTRL_HIPP_11_0393	scATAC_CTRL_HIPP_11_0393	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_HIPP_14_0586	scATAC_CTRL_HIPP_14_0586	scATAC_CTRL_HIPP_14_0586	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_MDFG_09_35	scATAC_CTRL_MDFG_09_35	scATAC_CTRL_MDFG_09_35	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_PARL_09_1589	scATAC_CTRL_PARL_09_1589	scATAC_CTRL_PARL_09_1589	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_SMTG_09_1589	scATAC_CTRL_SMTG_09_1589	scATAC_CTRL_SMTG_09_1589	Group	0	0	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE147672	scATAC_CTRL_SUNI_03_39	scATAC_CTRL_SUNI_03_39	scATAC_CTRL_SUNI_03_39	Group	0	0	NO	main	HIGH PATHOLOGY (Intermed ADNC B1+C2) — EXCLUDE per [[feedback-incidental-pathology-policy]]	2026-12-08
+geo-GSE147672	scATAC_CTRL_SUNI_04_38	scATAC_CTRL_SUNI_04_38	scATAC_CTRL_SUNI_04_38	Group	0	0	NO	main	HIGH PATHOLOGY (Intermed ADNC B1+C2) — EXCLUDE per [[feedback-incidental-pathology-policy]]	2026-12-08
+geo-GSE174367	GSE174367_snATAC-seq_filtered_peak_bc_matrix	GSE174367_snATAC-seq_filtered_peak_bc_matrix	GSE174367_snATAC-seq_filtered_peak_bc_matrix	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-100	Sample-100	Sample-100	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-101	Sample-101	Sample-101	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-17	Sample-17	Sample-17	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-19	Sample-19	Sample-19	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-22	Sample-22	Sample-22	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-27	Sample-27	Sample-27	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-33	Sample-33	Sample-33	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-37	Sample-37	Sample-37	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-40	Sample-40	Sample-40	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-43	Sample-43	Sample-43	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-45	Sample-45	Sample-45	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-46	Sample-46	Sample-46	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-47	Sample-47	Sample-47	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-50	Sample-50	Sample-50	donor_id	0	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE174367	Sample-52	Sample-52	Sample-52	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-58	Sample-58	Sample-58	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-66	Sample-66	Sample-66	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-82	Sample-82	Sample-82	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-90	Sample-90	Sample-90	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE174367	Sample-96	Sample-96	Sample-96	donor_id	0	0	YES	main	atlas: ad_control	2026-12-08
+geo-GSE178451	GSM5391762_HFA1_filtered_peak_bc_matrix	GSM5391762_HFA1_filtered_peak_bc_matrix	GSM5391762_HFA1_filtered_peak_bc_matrix	sample_id	6114	6114	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391763_HFA2_filtered_peak_bc_matrix	GSM5391763_HFA2_filtered_peak_bc_matrix	GSM5391763_HFA2_filtered_peak_bc_matrix	sample_id	1114	1114	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391764_HFA3_filtered_peak_bc_matrix	GSM5391764_HFA3_filtered_peak_bc_matrix	GSM5391764_HFA3_filtered_peak_bc_matrix	sample_id	6823	6823	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391765_HMA1_filtered_peak_bc_matrix	GSM5391765_HMA1_filtered_peak_bc_matrix	GSM5391765_HMA1_filtered_peak_bc_matrix	sample_id	7745	7745	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391766_HMA2_filtered_peak_bc_matrix	GSM5391766_HMA2_filtered_peak_bc_matrix	GSM5391766_HMA2_filtered_peak_bc_matrix	sample_id	6741	6741	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391767_HMA3_filtered_peak_bc_matrix	GSM5391767_HMA3_filtered_peak_bc_matrix	GSM5391767_HMA3_filtered_peak_bc_matrix	sample_id	5476	5476	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE178451	GSM5391768_HFA1P_filtered_peak_bc_matrix	GSM5391768_HFA1P_filtered_peak_bc_matrix	GSM5391768_HFA1P_filtered_peak_bc_matrix	sample_id	10128	10128	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE193688	GSM5818649_C16007	GSM5818649_C16007	GSM5818649_C16007	sample_id	2261	2261	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818650_C4176	GSM5818650_C4176	GSM5818650_C4176	sample_id	1637	1637	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818651_C4322	GSM5818651_C4322	GSM5818651_C4322	sample_id	3563	3563	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818652_C4361	GSM5818652_C4361	GSM5818652_C4361	sample_id	2671	2671	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818653_C4634	GSM5818653_C4634	GSM5818653_C4634	sample_id	903	903	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818654_C4660	GSM5818654_C4660	GSM5818654_C4660	sample_id	2773	2773	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818655_C4691	GSM5818655_C4691	GSM5818655_C4691	sample_id	1999	1999	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818656_C4814	GSM5818656_C4814	GSM5818656_C4814	sample_id	1750	1750	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818657_C5410	GSM5818657_C5410	GSM5818657_C5410	sample_id	2923	2923	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818658_P02284	GSM5818658_P02284	GSM5818658_P02284	sample_id	2229	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818659_P4205	GSM5818659_P4205	GSM5818659_P4205	sample_id	2104	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818660_P4560	GSM5818660_P4560	GSM5818660_P4560	sample_id	2873	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818661_P4653	GSM5818661_P4653	GSM5818661_P4653	sample_id	3527	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818662_P4772	GSM5818662_P4772	GSM5818662_P4772	sample_id	3119	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818663_P4884	GSM5818663_P4884	GSM5818663_P4884	sample_id	3519	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818664_P4919	GSM5818664_P4919	GSM5818664_P4919	sample_id	2105	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818665_P5318	GSM5818665_P5318	GSM5818665_P5318	sample_id	3162	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818666_P5331	GSM5818666_P5331	GSM5818666_P5331	sample_id	2216	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818667_P5626	GSM5818667_P5626	GSM5818667_P5626	sample_id	2071	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818668_P5662	GSM5818668_P5662	GSM5818668_P5662	sample_id	3145	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818669_P6259	GSM5818669_P6259	GSM5818669_P6259	sample_id	1694	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818670_P6320	GSM5818670_P6320	GSM5818670_P6320	sample_id	3966	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818671_P6323	GSM5818671_P6323	GSM5818671_P6323	sample_id	1952	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818672_P6326	GSM5818672_P6326	GSM5818672_P6326	sample_id	1819	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE193688	GSM5818673_YC4345	GSM5818673_YC4345	GSM5818673_YC4345	sample_id	2534	2534	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818674_YC5276	GSM5818674_YC5276	GSM5818674_YC5276	sample_id	3330	3330	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818675_YC5346	GSM5818675_YC5346	GSM5818675_YC5346	sample_id	3085	3085	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818676_YC5442	GSM5818676_YC5442	GSM5818676_YC5442	sample_id	2493	2493	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818677_YC5626	GSM5818677_YC5626	GSM5818677_YC5626	sample_id	3257	3257	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818678_YC5751	GSM5818678_YC5751	GSM5818678_YC5751	sample_id	4463	4463	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818679_YC5813	GSM5818679_YC5813	GSM5818679_YC5813	sample_id	2037	2037	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818680_YC5928	GSM5818680_YC5928	GSM5818680_YC5928	sample_id	2031	2031	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818681_YC6235	GSM5818681_YC6235	GSM5818681_YC6235	sample_id	3399	3399	YES	main	atlas: pd_control	2026-12-08
+geo-GSE193688	GSM5818682_YC914	GSM5818682_YC914	GSM5818682_YC914	sample_id	3487	3487	YES	main	atlas: pd_control	2026-12-08
+geo-GSE207334	2RT00374N	2RT00374N	2RT00374N	samplename	12262	12262	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE207334	RT00382N	RT00382N	RT00382N	samplename	11687	11687	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE207334	RT00383N	RT00383N	RT00383N	samplename	12689	12689	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE207334	RT00385N	RT00385N	RT00385N	samplename	5702	5702	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE207334	RT00390N	RT00390N	RT00390N	samplename	14598	14598	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE212630	GSM8735053_Control-1	GSM8735053_Control-1	GSM8735053_Control-1	sample_id	4079	4079	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735054_Control-2	GSM8735054_Control-2	GSM8735054_Control-2	sample_id	1953	1953	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735055_Control-3	GSM8735055_Control-3	GSM8735055_Control-3	sample_id	5083	5083	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735056_Control-4	GSM8735056_Control-4	GSM8735056_Control-4	sample_id	5375	5375	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735057_Control-5	GSM8735057_Control-5	GSM8735057_Control-5	sample_id	3688	3688	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735058_Control-6	GSM8735058_Control-6	GSM8735058_Control-6	sample_id	6505	6505	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735059_Control-7	GSM8735059_Control-7	GSM8735059_Control-7	sample_id	5820	5820	YES	main	atlas: als_control	2026-12-08
+geo-GSE212630	GSM8735060_TDPneg-1	GSM8735060_TDPneg-1	GSM8735060_TDPneg-1	sample_id	6990	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735061_TDPneg-2	GSM8735061_TDPneg-2	GSM8735061_TDPneg-2	sample_id	4174	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735062_TDPneg-3	GSM8735062_TDPneg-3	GSM8735062_TDPneg-3	sample_id	5368	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735063_TDPneg-4	GSM8735063_TDPneg-4	GSM8735063_TDPneg-4	sample_id	5107	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735064_TDPneg-5	GSM8735064_TDPneg-5	GSM8735064_TDPneg-5	sample_id	8933	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735065_TDPneg-6	GSM8735065_TDPneg-6	GSM8735065_TDPneg-6	sample_id	4405	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735066_TDPmed-1	GSM8735066_TDPmed-1	GSM8735066_TDPmed-1	sample_id	5010	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735067_TDPmed-2	GSM8735067_TDPmed-2	GSM8735067_TDPmed-2	sample_id	4278	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735068_TDPmed-3	GSM8735068_TDPmed-3	GSM8735068_TDPmed-3	sample_id	7179	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735069_TDPmed-4	GSM8735069_TDPmed-4	GSM8735069_TDPmed-4	sample_id	6350	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735070_TDPmed-5	GSM8735070_TDPmed-5	GSM8735070_TDPmed-5	sample_id	8640	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735071_TDPhigh-1	GSM8735071_TDPhigh-1	GSM8735071_TDPhigh-1	sample_id	3423	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735072_TDPhigh-2	GSM8735072_TDPhigh-2	GSM8735072_TDPhigh-2	sample_id	1945	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735073_TDPhigh-3	GSM8735073_TDPhigh-3	GSM8735073_TDPhigh-3	sample_id	4277	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735074_TDPhigh-4	GSM8735074_TDPhigh-4	GSM8735074_TDPhigh-4	sample_id	5516	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735075_TDPhigh-5	GSM8735075_TDPhigh-5	GSM8735075_TDPhigh-5	sample_id	6557	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735076_TDPhigh-6	GSM8735076_TDPhigh-6	GSM8735076_TDPhigh-6	sample_id	6077	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735077_TDPhigh-7	GSM8735077_TDPhigh-7	GSM8735077_TDPhigh-7	sample_id	7112	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE212630	GSM8735078_TDPhigh-8	GSM8735078_TDPhigh-8	GSM8735078_TDPhigh-8	sample_id	3508	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A10B10	A10B10	A10B10	donor_id	5379	5379	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A11B11	A11B11	A11B11	donor_id	6145	6145	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A12B12	A12B12	A12B12	donor_id	7176	7176	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A13B13	A13B13	A13B13	donor_id	7144	7144	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A14B14	A14B14	A14B14	donor_id	2991	2991	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A15B15	A15B15	A15B15	donor_id	5679	5679	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A16B16	A16B16	A16B16	donor_id	4328	4328	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A17B17	A17B17	A17B17	donor_id	2030	2030	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A18B18	A18B18	A18B18	donor_id	9119	9119	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A19B19	A19B19	A19B19	donor_id	2306	2306	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A1B1	A1B1	A1B1	donor_id	8138	8138	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A20B20	A20B20	A20B20	donor_id	3489	3489	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A21B21	A21B21	A21B21	donor_id	7784	7784	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A22B22	A22B22	A22B22	donor_id	6434	6434	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A23B23	A23B23	A23B23	donor_id	5932	5932	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A24B24	A24B24	A24B24	donor_id	5723	5723	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A25B25	A25B25	A25B25	donor_id	1304	1304	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A26B26	A26B26	A26B26	donor_id	6955	6955	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A27B27	A27B27	A27B27	donor_id	6935	6935	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A28B28	A28B28	A28B28	donor_id	2398	2398	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A29B29	A29B29	A29B29	donor_id	5146	5146	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A2B2	A2B2	A2B2	donor_id	5264	5264	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A30B30	A30B30	A30B30	donor_id	1926	1926	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A31B31	A31B31	A31B31	donor_id	5160	5160	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A32B32	A32B32	A32B32	donor_id	3570	3570	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A33B33	A33B33	A33B33	donor_id	5218	5218	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A34B34	A34B34	A34B34	donor_id	6500	6500	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A35B35	A35B35	A35B35	donor_id	3610	3610	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A36B36	A36B36	A36B36	donor_id	788	788	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A37B37	A37B37	A37B37	donor_id	6743	6743	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A38B38	A38B38	A38B38	donor_id	3498	3498	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A39B39	A39B39	A39B39	donor_id	4199	4199	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A3B3	A3B3	A3B3	donor_id	5733	5733	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A40B40	A40B40	A40B40	donor_id	3043	3043	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A41B41	A41B41	A41B41	donor_id	4163	4163	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A42B42	A42B42	A42B42	donor_id	1220	1220	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A4B4	A4B4	A4B4	donor_id	9069	9069	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A5B5	A5B5	A5B5	donor_id	2297	2297	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A6B6	A6B6	A6B6	donor_id	3177	3177	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A7B7	A7B7	A7B7	donor_id	1338	1338	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE246443	A8B8	A8B8	A8B8	donor_id	5206	5206	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE246443	A9B9	A9B9	A9B9	donor_id	5814	5814	YES	main	atlas: psychiatric_control	2026-12-08
+geo-GSE256207	s1	s1	s1	Sample	5223	5223	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s10	s10	s10	Sample	2304	2304	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s11	s11	s11	Sample	1668	1668	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s12	s12	s12	Sample	4570	4570	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s13	s13	s13	Sample	2193	2193	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s14	s14	s14	Sample	1355	1355	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s15	s15	s15	Sample	5636	5636	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s16	s16	s16	Sample	7076	7076	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s17	s17	s17	Sample	5114	5114	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s18	s18	s18	Sample	1973	1973	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s19	s19	s19	Sample	5456	5456	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s2	s2	s2	Sample	4840	4840	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s20	s20	s20	Sample	7605	7605	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s21	s21	s21	Sample	4164	4164	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s22	s22	s22	Sample	3318	3318	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s23	s23	s23	Sample	5612	5612	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s24	s24	s24	Sample	6225	6225	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s25	s25	s25	Sample	1844	1844	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s26	s26	s26	Sample	2096	2096	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s27	s27	s27	Sample	1224	1224	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s28	s28	s28	Sample	4891	4891	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s29	s29	s29	Sample	5500	5500	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s3	s3	s3	Sample	3535	3535	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s30	s30	s30	Sample	4870	4870	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s31	s31	s31	Sample	2448	2448	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s32	s32	s32	Sample	3747	3747	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s33	s33	s33	Sample	982	982	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s34	s34	s34	Sample	4778	4778	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s35	s35	s35	Sample	4087	4087	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s36	s36	s36	Sample	3508	3508	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s37	s37	s37	Sample	4139	4139	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s38	s38	s38	Sample	3466	3466	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s39	s39	s39	Sample	2400	2400	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s4	s4	s4	Sample	8145	8145	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s40	s40	s40	Sample	5342	5342	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s41	s41	s41	Sample	3139	3139	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s42	s42	s42	Sample	5504	5504	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s43	s43	s43	Sample	2853	2853	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s44	s44	s44	Sample	6141	6141	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s45	s45	s45	Sample	2546	2546	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s47	s47	s47	Sample	3876	3876	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s48	s48	s48	Sample	4333	4333	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s49	s49	s49	Sample	5373	5373	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s5	s5	s5	Sample	4649	4649	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s50	s50	s50	Sample	5067	5067	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s51	s51	s51	Sample	6164	6164	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s52	s52	s52	Sample	5433	5433	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s53	s53	s53	Sample	2833	2833	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s54	s54	s54	Sample	6350	6350	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s55	s55	s55	Sample	4048	4048	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s56	s56	s56	Sample	5286	5286	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s57	s57	s57	Sample	3365	3365	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s58	s58	s58	Sample	1170	1170	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s59	s59	s59	Sample	1805	1805	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s6	s6	s6	Sample	4623	4623	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s60	s60	s60	Sample	6445	6445	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s61	s61	s61	Sample	8115	8115	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s62	s62	s62	Sample	3539	3539	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s63	s63	s63	Sample	7690	7690	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s64	s64	s64	Sample	1847	1847	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s65	s65	s65	Sample	6511	6511	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s66	s66	s66	Sample	7802	7802	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s67	s67	s67	Sample	7420	7420	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s68	s68	s68	Sample	2950	2950	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s69	s69	s69	Sample	8707	8707	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s7	s7	s7	Sample	6803	6803	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s70	s70	s70	Sample	7736	7736	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s71	s71	s71	Sample	4458	4458	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s72	s72	s72	Sample	5708	5708	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s73	s73	s73	Sample	3463	3463	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s74	s74	s74	Sample	4931	4931	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s75	s75	s75	Sample	6993	6993	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s76	s76	s76	Sample	3733	3733	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s77	s77	s77	Sample	3539	3539	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s78	s78	s78	Sample	3268	3268	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s79	s79	s79	Sample	3289	3289	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s8	s8	s8	Sample	3090	3090	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s80	s80	s80	Sample	2980	2980	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s81	s81	s81	Sample	1172	1172	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s82	s82	s82	Sample	2070	2070	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s83	s83	s83	Sample	7490	7490	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s84	s84	s84	Sample	2283	2283	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s85	s85	s85	Sample	3248	3248	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s86	s86	s86	Sample	1840	1840	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s87	s87	s87	Sample	4480	4480	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s88	s88	s88	Sample	5108	5108	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s89	s89	s89	Sample	7139	7139	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s9	s9	s9	Sample	5018	5018	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE256207	s90	s90	s90	Sample	7327	7327	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE256207	s91	s91	s91	Sample	5355	5355	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE259298	Sample_10	Sample_10	Sample_10	donor_id	11021	11021	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_11	Sample_11	Sample_11	donor_id	2096	2096	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE259298	Sample_13	Sample_13	Sample_13	donor_id	1666	1666	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE259298	Sample_14	Sample_14	Sample_14	donor_id	15386	15386	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_15	Sample_15	Sample_15	donor_id	7380	7380	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_16	Sample_16	Sample_16	donor_id	10127	10127	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_17	Sample_17	Sample_17	donor_id	6807	6807	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE259298	Sample_24	Sample_24	Sample_24	donor_id	634	634	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE259298	Sample_5	Sample_5	Sample_5	donor_id	7494	7494	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_6	Sample_6	Sample_6	donor_id	3460	3460	YES	main	atlas: ad_control	2026-12-08
+geo-GSE259298	Sample_8	Sample_8	Sample_8	donor_id	1131	1131	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE259298	Sample_9	Sample_9	Sample_9	donor_id	5674	5674	YES	main	atlas: ad_control	2026-12-08
+geo-GSE266303	FCD_IIIa_1	FCD_IIIa_1	FCD_IIIa_1	sample_id	8229	0	YES	main	atlas: focal_cortical_dysplasia	2026-12-08
+geo-GSE266303	FCD_IIIa_2	FCD_IIIa_2	FCD_IIIa_2	sample_id	8601	0	YES	main	atlas: focal_cortical_dysplasia	2026-12-08
+geo-GSE266303	iHS_1	iHS_1	iHS_1	sample_id	9915	9915	YES	main	atlas: epilepsy_non_lesional	2026-12-08
+geo-GSE266303	iHS_2	iHS_2	iHS_2	sample_id	11871	11871	YES	main	atlas: epilepsy_non_lesional	2026-12-08
+geo-GSE274986	COHORT_EXCLUDED	COHORT_EXCLUDED	COHORT_EXCLUDED		0	0	NO	excluded_cohort	COHORT-LEVEL EXCLUDE: GBM tumor, not normal brain	2026-12-08
+geo-GSE288939	GSE288939_ivs_atac	GSE288939_ivs_atac	GSE288939_ivs_atac	sample	47411	47411	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE288939	GSE288939_ivs_rna	GSE288939_ivs_rna	GSE288939_ivs_rna	sample	47411	47411	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE288939	GSE288939_mea_rna	GSE288939_mea_rna	GSE288939_mea_rna	sample	50067	50067	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HF5350	GSE296139_HF5350	GSE296139_HF5350	sample_id	705957	705957	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HF5751	GSE296139_HF5751	GSE296139_HF5751	sample_id	714335	714335	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HF5822	GSE296139_HF5822	GSE296139_HF5822	sample_id	720395	720395	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HM1076	GSE296139_HM1076	GSE296139_HM1076	sample_id	731843	731843	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HM5938	GSE296139_HM5938	GSE296139_HM5938	sample_id	731386	731386	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296139	GSE296139_HM64	GSE296139_HM64	GSE296139_HM64	sample_id	729061	729061	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT-X4	GSE296329_MUPIT-X4	GSE296329_MUPIT-X4	sample_id	736028	736028	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT2-X4	GSE296329_MUPIT2-X4	GSE296329_MUPIT2-X4	sample_id	736156	736156	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT3-X4	GSE296329_MUPIT3-X4	GSE296329_MUPIT3-X4	sample_id	735730	735730	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT4-X4	GSE296329_MUPIT4-X4	GSE296329_MUPIT4-X4	sample_id	735930	735930	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT5-X4	GSE296329_MUPIT5-X4	GSE296329_MUPIT5-X4	sample_id	736085	736085	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296329	GSE296329_MUPIT6-X4	GSE296329_MUPIT6-X4	GSE296329_MUPIT6-X4	sample_id	736041	736041	YES	excluded_pituitary	atlas: strictly_normal	2026-12-08
+geo-GSE296943	GSE296943_Control1	GSE296943_Control1	GSE296943_Control1	sample_id	4581	4581	YES	main	atlas: HIV_ANI (asymptomatic, kept per JP ruling on incidental findings)	2026-12-08
+geo-GSE296943	GSE296943_Control2	GSE296943_Control2	GSE296943_Control2	sample_id	3951	3951	YES	main	atlas: HIV_ANI (asymptomatic, kept per JP ruling on incidental findings)	2026-12-08
+geo-GSE296943	GSE296943_Hand1	GSE296943_Hand1	GSE296943_Hand1	sample_id	1731	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE296943	GSE296943_Hand2	GSE296943_Hand2	GSE296943_Hand2	sample_id	1858	0	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B10C1Q	GSE305146_B10C1Q	GSE305146_B10C1Q	sample	20000	20000	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B10D1N	GSE305146_B10D1N	GSE305146_B10D1N	sample	2828	2828	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B11C1A	GSE305146_B11C1A	GSE305146_B11C1A	sample	4213	4213	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B11C1C	GSE305146_B11C1C	GSE305146_B11C1C	sample	12169	12169	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B11C2H	GSE305146_B11C2H	GSE305146_B11C2H	sample	6580	6580	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B11D1B	GSE305146_B11D1B	GSE305146_B11D1B	sample	1330	1330	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B11D1E	GSE305146_B11D1E	GSE305146_B11D1E	sample	3463	3463	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B11D2F	GSE305146_B11D2F	GSE305146_B11D2F	sample	6985	6985	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B11D2G	GSE305146_B11D2G	GSE305146_B11D2G	sample	5496	5496	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B12C1A	GSE305146_B12C1A	GSE305146_B12C1A	sample	6920	6920	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B12C2G	GSE305146_B12C2G	GSE305146_B12C2G	sample	12661	12661	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B12C3B	GSE305146_B12C3B	GSE305146_B12C3B	sample	7792	7792	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B12C4E	GSE305146_B12C4E	GSE305146_B12C4E	sample	9013	9013	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B12D1F	GSE305146_B12D1F	GSE305146_B12D1F	sample	15302	15302	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B12D2D	GSE305146_B12D2D	GSE305146_B12D2D	sample	7192	7192	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B12D4H	GSE305146_B12D4H	GSE305146_B12D4H	sample	1949	1949	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B13C1	GSE305146_B13C1	GSE305146_B13C1	sample	6668	6668	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B13C2C	GSE305146_B13C2C	GSE305146_B13C2C	sample	4722	4722	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B13D1	GSE305146_B13D1	GSE305146_B13D1	sample	8254	8254	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B13D2D	GSE305146_B13D2D	GSE305146_B13D2D	sample	6180	6180	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B13D3G	GSE305146_B13D3G	GSE305146_B13D3G	sample	5359	5359	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B13D3H	GSE305146_B13D3H	GSE305146_B13D3H	sample	4656	4656	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B13D4F	GSE305146_B13D4F	GSE305146_B13D4F	sample	5164	5164	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B14C1G	GSE305146_B14C1G	GSE305146_B14C1G	sample	6351	6351	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B14D1H	GSE305146_B14D1H	GSE305146_B14D1H	sample	225	225	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B15C1H	GSE305146_B15C1H	GSE305146_B15C1H	sample	266	266	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B15C1L	GSE305146_B15C1L	GSE305146_B15C1L	sample	5437	5437	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B15D1K	GSE305146_B15D1K	GSE305146_B15D1K	sample	3709	3709	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B15D1M	GSE305146_B15D1M	GSE305146_B15D1M	sample	9927	9927	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B16C1H	GSE305146_B16C1H	GSE305146_B16C1H	sample	16002	16002	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B16D1L	GSE305146_B16D1L	GSE305146_B16D1L	sample	11382	11382	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B17C1J	GSE305146_B17C1J	GSE305146_B17C1J	sample	3577	3577	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B17C2L	GSE305146_B17C2L	GSE305146_B17C2L	sample	652	652	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B17C2M	GSE305146_B17C2M	GSE305146_B17C2M	sample	2138	2138	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B17D1K	GSE305146_B17D1K	GSE305146_B17D1K	sample	6375	6375	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B17D2F	GSE305146_B17D2F	GSE305146_B17D2F	sample	425	425	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B18C1P	GSE305146_B18C1P	GSE305146_B18C1P	sample	2538	2538	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B18C1S	GSE305146_B18C1S	GSE305146_B18C1S	sample	4854	4854	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B18C2M	GSE305146_B18C2M	GSE305146_B18C2M	sample	12084	12084	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B18D1Q	GSE305146_B18D1Q	GSE305146_B18D1Q	sample	8257	8257	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B18D1R	GSE305146_B18D1R	GSE305146_B18D1R	sample	3147	3147	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B18D2L	GSE305146_B18D2L	GSE305146_B18D2L	sample	3613	3613	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE305146	GSE305146_B20C1M	GSE305146_B20C1M	GSE305146_B20C1M	sample	9859	9859	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B20C2E	GSE305146_B20C2E	GSE305146_B20C2E	sample	14860	14860	YES	main	atlas: other_acceptable	2026-12-08
+geo-GSE305146	GSE305146_B20D1B	GSE305146_B20D1B	GSE305146_B20D1B	sample	12666	12666	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558415_C796CBm_feature_bc_matrix	GSM9558415_C796CBm_feature_bc_matrix	GSM9558415_C796CBm_feature_bc_matrix	sample_id	690512	690512	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558417_C797CBm_feature_bc_matrix	GSM9558417_C797CBm_feature_bc_matrix	GSM9558417_C797CBm_feature_bc_matrix	sample_id	689712	689712	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558419_C798CBm_feature_bc_matrix	GSM9558419_C798CBm_feature_bc_matrix	GSM9558419_C798CBm_feature_bc_matrix	sample_id	680573	680573	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558421_C799CBm_feature_bc_matrix	GSM9558421_C799CBm_feature_bc_matrix	GSM9558421_C799CBm_feature_bc_matrix	sample_id	663033	663033	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558423_H187CBm_feature_bc_matrix	GSM9558423_H187CBm_feature_bc_matrix	GSM9558423_H187CBm_feature_bc_matrix	sample_id	702475	702475	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE322785	GSM9558425_H390CBm_feature_bc_matrix	GSM9558425_H390CBm_feature_bc_matrix	GSM9558425_H390CBm_feature_bc_matrix	sample_id	698843	698843	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE322785	GSM9558427_H628CBm_feature_bc_matrix	GSM9558427_H628CBm_feature_bc_matrix	GSM9558427_H628CBm_feature_bc_matrix	sample_id	694285	694285	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE322785	GSM9558429_P165CBm_feature_bc_matrix	GSM9558429_P165CBm_feature_bc_matrix	GSM9558429_P165CBm_feature_bc_matrix	sample_id	705039	705039	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558431_P166CBm_feature_bc_matrix	GSM9558431_P166CBm_feature_bc_matrix	GSM9558431_P166CBm_feature_bc_matrix	sample_id	702395	702395	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558433_P795CBm_feature_bc_matrix	GSM9558433_P795CBm_feature_bc_matrix	GSM9558433_P795CBm_feature_bc_matrix	sample_id	670916	670916	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558435_R160CBm_feature_bc_matrix	GSM9558435_R160CBm_feature_bc_matrix	GSM9558435_R160CBm_feature_bc_matrix	sample_id	698506	698506	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558437_R161CBm_feature_bc_matrix	GSM9558437_R161CBm_feature_bc_matrix	GSM9558437_R161CBm_feature_bc_matrix	sample_id	715026	715026	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558439_R218CBm_feature_bc_matrix	GSM9558439_R218CBm_feature_bc_matrix	GSM9558439_R218CBm_feature_bc_matrix	sample_id	691688	691688	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE322785	GSM9558441_R250CBm_feature_bc_matrix	GSM9558441_R250CBm_feature_bc_matrix	GSM9558441_R250CBm_feature_bc_matrix	sample_id	678775	678775	NO	main	atlas: EXCLUDE	2026-12-08
+geo-GSE325789	GSM9613443_P1_N_outs	GSM9613443_P1_N_outs	GSM9613443_P1_N_outs	sample_id	3074	3074	YES	excluded_pituitary	atlas: nfpa_tumor_control	2026-12-08
+geo-GSE325789	GSM9613445_P1_T_outs	GSM9613445_P1_T_outs	GSM9613445_P1_T_outs	sample_id	910	0	NO	excluded_pituitary	atlas: EXCLUDE	2026-12-08
+geo-GSE325789	GSM9613447_P2_N_outs	GSM9613447_P2_N_outs	GSM9613447_P2_N_outs	sample_id	8138	8138	YES	excluded_pituitary	atlas: nfpa_tumor_control	2026-12-08
+geo-GSE325789	GSM9613449_P2_T_outs	GSM9613449_P2_T_outs	GSM9613449_P2_T_outs	sample_id	7091	0	NO	excluded_pituitary	atlas: EXCLUDE	2026-12-08
+geo-GSE325789	GSM9613451_P3_T_outs	GSM9613451_P3_T_outs	GSM9613451_P3_T_outs	sample_id	8364	0	NO	excluded_pituitary	atlas: EXCLUDE	2026-12-08
+geo-GSE325789	GSM9613453_P4_T_outs	GSM9613453_P4_T_outs	GSM9613453_P4_T_outs	sample_id	9686	0	NO	excluded_pituitary	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUAJ995AXE	NEUAJ995AXE	NEUAJ995AXE	Subject ID	5757	5757	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUCG659ERU	NEUCG659ERU	NEUCG659ERU	Subject ID	5142	5142	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NEUCY461UB1	NEUCY461UB1	NEUCY461UB1	Subject ID	2865	2865	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUDJ612NZM	NEUDJ612NZM	NEUDJ612NZM	Subject ID	5255	5255	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUDM397JGD	NEUDM397JGD	NEUDM397JGD	Subject ID	15701	15701	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUGA843KLV	NEUGA843KLV	NEUGA843KLV	Subject ID	6122	6122	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUGT049MJ1	NEUGT049MJ1	NEUGT049MJ1	Subject ID	7656	7656	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUKT470MVZ	NEUKT470MVZ	NEUKT470MVZ	Subject ID	9700	9700	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEULV205HP5	NEULV205HP5	NEULV205HP5	Subject ID	7628	7628	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUPH726JJJ	NEUPH726JJJ	NEUPH726JJJ	Subject ID	4327	4327	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NEUVM032BF2	NEUVM032BF2	NEUVM032BF2	Subject ID	9493	9493	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NEUXV447YXF	NEUXV447YXF	NEUXV447YXF	Subject ID	3679	3679	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE330130	NY7032	NY7032	NY7032	Subject ID	4995	4995	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7075	NY7075	NY7075	Subject ID	2539	2539	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7149	NY7149	NY7149	Subject ID	10853	10853	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7183	NY7183	NY7183	Subject ID	1867	1867	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7195	NY7195	NY7195	Subject ID	4432	4432	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7201	NY7201	NY7201	Subject ID	3156	3156	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	NY7213	NY7213	NY7213	Subject ID	1681	1681	YES	spinal_cord_lumbar	atlas: als_control	2026-12-08
+geo-GSE330130	SD004/16	SD004/16	SD004/16	Subject ID	5453	5453	NO	spinal_cord_lumbar	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743287_S17	GSM9743287_S17	GSM9743287_S17	donor_id	25129	25129	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743288_S19	GSM9743288_S19	GSM9743288_S19	donor_id	19062	19062	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743289_S9	GSM9743289_S9	GSM9743289_S9	donor_id	25392	25392	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743290_S10	GSM9743290_S10	GSM9743290_S10	donor_id	19599	19599	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743291_S21	GSM9743291_S21	GSM9743291_S21	donor_id	21134	21134	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE331288	GSM9743292_S22	GSM9743292_S22	GSM9743292_S22	donor_id	21524	21524	NO	organoid_crispri	atlas: EXCLUDE	2026-12-08
+geo-GSE336954	GSM9845202_RT00254N	GSM9845202_RT00254N	GSM9845202_RT00254N	sample_id	10805	10315	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845204_RT00255N	GSM9845204_RT00255N	GSM9845204_RT00255N	sample_id	5849	5279	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845206_RT00256N	GSM9845206_RT00256N	GSM9845206_RT00256N	sample_id	0	2017	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845208_RT00257N	GSM9845208_RT00257N	GSM9845208_RT00257N	sample_id	0	4332	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845210_RT00258N	GSM9845210_RT00258N	GSM9845210_RT00258N	sample_id	0	7768	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845212_RT00259N	GSM9845212_RT00259N	GSM9845212_RT00259N	sample_id	0	8766	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845214_RT00260N	GSM9845214_RT00260N	GSM9845214_RT00260N	sample_id	0	5940	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845216_RT00261NRP	GSM9845216_RT00261NRP	GSM9845216_RT00261NRP	sample_id	0	8077	YES	main	[NRP: needs supplementary review for donor collapse] atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845218_RT00262N	GSM9845218_RT00262N	GSM9845218_RT00262N	sample_id	0	11426	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845220_RT00263N	GSM9845220_RT00263N	GSM9845220_RT00263N	sample_id	0	11526	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845222_RT00264N	GSM9845222_RT00264N	GSM9845222_RT00264N	sample_id	0	14708	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845224_RT00265NRP	GSM9845224_RT00265NRP	GSM9845224_RT00265NRP	sample_id	0	3139	YES	main	[NRP: needs supplementary review for donor collapse] atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845226_RT00269N	GSM9845226_RT00269N	GSM9845226_RT00269N	sample_id	0	8497	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845228_RT00270N	GSM9845228_RT00270N	GSM9845228_RT00270N	sample_id	0	12050	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845230_RT00271N	GSM9845230_RT00271N	GSM9845230_RT00271N	sample_id	0	7872	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845232_RT00273N	GSM9845232_RT00273N	GSM9845232_RT00273N	sample_id	0	9603	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845234_RT00274N	GSM9845234_RT00274N	GSM9845234_RT00274N	sample_id	0	4456	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845236_RT00275N	GSM9845236_RT00275N	GSM9845236_RT00275N	sample_id	0	8986	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845238_RT00276N	GSM9845238_RT00276N	GSM9845238_RT00276N	sample_id	0	3658	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845240_RT00277N	GSM9845240_RT00277N	GSM9845240_RT00277N	sample_id	0	4428	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845242_RT00278N	GSM9845242_RT00278N	GSM9845242_RT00278N	sample_id	0	8466	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845244_RT00279NRP	GSM9845244_RT00279NRP	GSM9845244_RT00279NRP	sample_id	0	3150	YES	main	[NRP: needs supplementary review for donor collapse] atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845246_RT00280N	GSM9845246_RT00280N	GSM9845246_RT00280N	sample_id	0	10497	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845248_RT00281N	GSM9845248_RT00281N	GSM9845248_RT00281N	sample_id	0	13477	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845250_RT00282N	GSM9845250_RT00282N	GSM9845250_RT00282N	sample_id	0	9574	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845252_RT00283N	GSM9845252_RT00283N	GSM9845252_RT00283N	sample_id	0	9581	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845254_RT00284N	GSM9845254_RT00284N	GSM9845254_RT00284N	sample_id	0	5937	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845256_RT00285N	GSM9845256_RT00285N	GSM9845256_RT00285N	sample_id	0	12784	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845258_RT00286N	GSM9845258_RT00286N	GSM9845258_RT00286N	sample_id	0	10423	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845260_RT00287N	GSM9845260_RT00287N	GSM9845260_RT00287N	sample_id	0	5951	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845262_RT00288N	GSM9845262_RT00288N	GSM9845262_RT00288N	sample_id	0	12677	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845264_RT00291N	GSM9845264_RT00291N	GSM9845264_RT00291N	sample_id	0	14376	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845266_RT00292N	GSM9845266_RT00292N	GSM9845266_RT00292N	sample_id	0	17365	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845268_RT00293NRP	GSM9845268_RT00293NRP	GSM9845268_RT00293NRP	sample_id	0	14529	NO	main	[NRP: needs supplementary review for donor collapse] AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845270_RT00294N	GSM9845270_RT00294N	GSM9845270_RT00294N	sample_id	0	13150	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845272_RT00295N	GSM9845272_RT00295N	GSM9845272_RT00295N	sample_id	0	10049	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845274_RT00483	GSM9845274_RT00483	GSM9845274_RT00483	sample_id	0	3743	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845276_RT00484	GSM9845276_RT00484	GSM9845276_RT00484	sample_id	0	9134	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845278_RT00485	GSM9845278_RT00485	GSM9845278_RT00485	sample_id	0	8075	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845280_RT00487N	GSM9845280_RT00487N	GSM9845280_RT00487N	sample_id	0	5739	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845282_RT00488N	GSM9845282_RT00488N	GSM9845282_RT00488N	sample_id	0	4584	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845284_RT00489N	GSM9845284_RT00489N	GSM9845284_RT00489N	sample_id	0	4910	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845286_RT00490N	GSM9845286_RT00490N	GSM9845286_RT00490N	sample_id	0	4396	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845288_RT00491N	GSM9845288_RT00491N	GSM9845288_RT00491N	sample_id	0	12442	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845290_RT00492N	GSM9845290_RT00492N	GSM9845290_RT00492N	sample_id	0	11438	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845292_RT00493N	GSM9845292_RT00493N	GSM9845292_RT00493N	sample_id	0	10982	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845294_RT00494N	GSM9845294_RT00494N	GSM9845294_RT00494N	sample_id	0	10111	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845296_RT00495N	GSM9845296_RT00495N	GSM9845296_RT00495N	sample_id	0	8507	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845298_RT00496N	GSM9845298_RT00496N	GSM9845298_RT00496N	sample_id	0	11352	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845300_RT00497N	GSM9845300_RT00497N	GSM9845300_RT00497N	sample_id	0	13187	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845302_RT00498N	GSM9845302_RT00498N	GSM9845302_RT00498N	sample_id	0	10894	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845304_RT00499N	GSM9845304_RT00499N	GSM9845304_RT00499N	sample_id	0	9319	NO	main	AUD case: policy filter excludes alcohol-use-disorder from main	2026-12-08
+geo-GSE336954	GSM9845306_RT00500N	GSM9845306_RT00500N	GSM9845306_RT00500N	sample_id	0	7444	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845324_RT0479N	GSM9845324_RT0479N	GSM9845324_RT0479N	sample_id	0	1816	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE336954	GSM9845326_RT0480N	GSM9845326_RT0480N	GSM9845326_RT0480N	sample_id	0	6806	YES	main	atlas: strictly_normal	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0001HH	MS0001HH	MS0001HH	sample_id	5543	5543	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0002II	MS0002II	MS0002II	sample_id	3520	3520	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0003JJ	MS0003JJ	MS0003JJ	sample_id	2191	2191	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0004KK	MS0004KK	MS0004KK	sample_id	4176	4176	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0005LL	MS0005LL	MS0005LL	sample_id	6580	6580	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0006MM	MS0006MM	MS0006MM	sample_id	2890	2890	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0013TT	MS0013TT	MS0013TT	sample_id	971	971	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0014UU	MS0014UU	MS0014UU	sample_id	2563	2563	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0015VV	MS0015VV	MS0015VV	sample_id	1265	1265	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0016WW	MS0016WW	MS0016WW	sample_id	654	654	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0018YY	MS0018YY	MS0018YY	sample_id	940	940	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0025FF	MS0025FF	MS0025FF	sample_id	510	510	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0026GG	MS0026GG	MS0026GG	sample_id	1782	1782	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0027HH	MS0027HH	MS0027HH	sample_id	492	492	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0033NN	MS0033NN	MS0033NN	sample_id	1700	1700	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0035PP	MS0035PP	MS0035PP	sample_id	2997	2997	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0037SS	MS0037SS	MS0037SS	sample_id	528	528	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0039UU	MS0039UU	MS0039UU	sample_id	449	449	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0043YY	MS0043YY	MS0043YY	sample_id	3328	3328	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0045AA	MS0045AA	MS0045AA	sample_id	1268	1268	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0047CC	MS0047CC	MS0047CC	sample_id	5485	5485	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0049EE	MS0049EE	MS0049EE	sample_id	1916	1916	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0051GG	MS0051GG	MS0051GG	sample_id	4135	4135	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0053II	MS0053II	MS0053II	sample_id	7024	7024	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0055KK	MS0055KK	MS0055KK	sample_id	4090	4090	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0057MM	MS0057MM	MS0057MM	sample_id	4078	4078	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0059OO	MS0059OO	MS0059OO	sample_id	2880	2880	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0061QQ	MS0061QQ	MS0061QQ	sample_id	5958	5958	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0063SS	MS0063SS	MS0063SS	sample_id	3590	3590	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0065UU	MS0065UU	MS0065UU	sample_id	7338	7338	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0067WW	MS0067WW	MS0067WW	sample_id	4265	4265	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0069YY	MS0069YY	MS0069YY	sample_id	7609	7609	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0075EE	MS0075EE	MS0075EE	sample_id	3382	3382	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0081KK	MS0081KK	MS0081KK	sample_id	4883	4883	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0087QQ	MS0087QQ	MS0087QQ	sample_id	5474	5474	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0089SS	MS0089SS	MS0089SS	sample_id	5571	5571	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0091UU	MS0091UU	MS0091UU	sample_id	9399	9399	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0093WW	MS0093WW	MS0093WW	sample_id	8255	8255	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0095YY	MS0095YY	MS0095YY	sample_id	11278	11278	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0097BB	MS0097BB	MS0097BB	sample_id	14699	14699	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0099DD	MS0099DD	MS0099DD	sample_id	10406	10406	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0101FF	MS0101FF	MS0101FF	sample_id	9131	9131	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0103HH	MS0103HH	MS0103HH	sample_id	4240	4240	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0105JJ	MS0105JJ	MS0105JJ	sample_id	5160	5160	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0107LL	MS0107LL	MS0107LL	sample_id	5229	5229	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0109NN	MS0109NN	MS0109NN	sample_id	5546	5546	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0111PP	MS0111PP	MS0111PP	sample_id	5537	5537	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0113RR	MS0113RR	MS0113RR	sample_id	4671	4671	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0115TT	MS0115TT	MS0115TT	sample_id	4045	4045	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0117WW	MS0117WW	MS0117WW	sample_id	4368	4368	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0119YY	MS0119YY	MS0119YY	sample_id	8661	8661	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0121AA	MS0121AA	MS0121AA	sample_id	2939	2939	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0123CC	MS0123CC	MS0123CC	sample_id	6703	6703	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0125EE	MS0125EE	MS0125EE	sample_id	7483	7483	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0127GG	MS0127GG	MS0127GG	sample_id	9810	9810	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0129II	MS0129II	MS0129II	sample_id	9043	9043	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0131KK	MS0131KK	MS0131KK	sample_id	3399	3399	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0133MM	MS0133MM	MS0133MM	sample_id	8706	8706	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0135OO	MS0135OO	MS0135OO	sample_id	5730	5730	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0137QQ	MS0137QQ	MS0137QQ	sample_id	7750	7750	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0139SS	MS0139SS	MS0139SS	sample_id	4510	4510	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0141UU	MS0141UU	MS0141UU	sample_id	11996	11996	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0143WW	MS0143WW	MS0143WW	sample_id	7786	7786	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0145YY	MS0145YY	MS0145YY	sample_id	11324	11324	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0147AA	MS0147AA	MS0147AA	sample_id	5988	5988	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0149CC	MS0149CC	MS0149CC	sample_id	6163	6163	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0167UU	MS0167UU	MS0167UU	sample_id	6230	6230	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0169WW	MS0169WW	MS0169WW	sample_id	6928	6928	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0171YY	MS0171YY	MS0171YY	sample_id	4740	4740	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0173AA	MS0173AA	MS0173AA	sample_id	4343	4343	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0175CC	MS0175CC	MS0175CC	sample_id	3482	3482	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0177EE	MS0177EE	MS0177EE	sample_id	5962	5962	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0179GG	MS0179GG	MS0179GG	sample_id	1958	1958	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0181II	MS0181II	MS0181II	sample_id	5971	5971	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0183KK	MS0183KK	MS0183KK	sample_id	7049	7049	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0185MM	MS0185MM	MS0185MM	sample_id	5062	5062	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0187OO	MS0187OO	MS0187OO	sample_id	5143	5143	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0189QQ	MS0189QQ	MS0189QQ	sample_id	4299	4299	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0191SS	MS0191SS	MS0191SS	sample_id	5497	5497	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0193UU	MS0193UU	MS0193UU	sample_id	4476	4476	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0195WW	MS0195WW	MS0195WW	sample_id	5867	5867	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0197YY	MS0197YY	MS0197YY	sample_id	6334	6334	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204JJ	MS0204JJ	MS0204JJ	sample_id	4394	4394	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204KK	MS0204KK	MS0204KK	sample_id	8334	8334	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204LL	MS0204LL	MS0204LL	sample_id	8086	8086	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204MM	MS0204MM	MS0204MM	sample_id	6116	6116	YES	main	atlas: ptsd_control	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204NN	MS0204NN	MS0204NN	sample_id	1965	1965	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0204OO	MS0204OO	MS0204OO	sample_id	4213	4213	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214AA	MS0214AA	MS0214AA	sample_id	1844	1844	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214VV	MS0214VV	MS0214VV	sample_id	3407	3407	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214WW	MS0214WW	MS0214WW	sample_id	779	779	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214XX	MS0214XX	MS0214XX	sample_id	1431	1431	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214YY	MS0214YY	MS0214YY	sample_id	2776	2776	NO	main	atlas: EXCLUDE	2026-12-08
+hwang-girgenti-ptsd-zen15186498	MS0214ZZ	MS0214ZZ	MS0214ZZ	sample_id	4367	4367	YES	main	atlas: ptsd_control	2026-12-08
+sea-ad	H19.30.002	H19.30.002	H19.30.002	Donor ID	4375	4375	PENDING	main	ADNC verification pending; hold from Phase D	2026-12-08
+sea-ad	H19.30.004	H19.30.004	H19.30.004	Donor ID	3008	3008	PENDING	main	ADNC verification pending; hold from Phase D	2026-12-08
+sea-ad	H21.33.003	H21.33.003	H21.33.003	Donor ID	9511	9511	YES	main	atlas: strictly_normal	2026-12-08
+sea-ad	H21.33.004	H21.33.004	H21.33.004	Donor ID	9378	9378	YES	main	atlas: strictly_normal	2026-12-08
+sea-ad	H21.33.019	H21.33.019	H21.33.019	Donor ID	18874	18874	YES	main	atlas: strictly_normal	2026-12-08
+sea-ad	H21.33.028	H21.33.028	H21.33.028	Donor ID	3486	3486	YES	main	atlas: strictly_normal	2026-12-08
+geo-GSE214979	NT1261	NT1261	NT1261	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=1); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	1230	1230	1230	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=1); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	NT1271	NT1271	NT1271	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=1); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	HCT17HEX	HCT17HEX	HCT17HEX	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=1); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	HCTZZT	HCTZZT	HCTZZT	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=1); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	1238	1238	1238	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=2); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	1224	1224	1224	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=2); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE214979	3586	3586	3586	donor_id	0	0	YES	main	Anderson/Rizzardi 2023 DLPFC (PMID 36950385) matched control (n_atac_libraries=2); n_cells pending bgzf fix + A2	2026-12-08
+geo-GSE259298	Sample1	Sample1	Sample1	donor_id	0	0	NO	main	atlas: EXCLUDE (Pick's disease); dual-regex naming (Sample1 no underscore); n_cells pending peer re-ingest	2026-12-08
+geo-GSE259298	Sample2	Sample2	Sample2	donor_id	0	0	YES	main	atlas: ad_control; dual-regex naming (Sample2 no underscore); n_cells pending peer re-ingest	2026-12-08
+geo-GSE259298	Sample3	Sample3	Sample3	donor_id	0	0	NO	main	atlas: EXCLUDE (Pick's disease); dual-regex naming (Sample3 no underscore); n_cells pending peer re-ingest	2026-12-08
+geo-GSE259298	Sample4	Sample4	Sample4	donor_id	0	0	YES	main	atlas: ad_control; dual-regex naming (Sample4 no underscore); n_cells pending peer re-ingest	2026-12-08
+zen-19-aerts-pd-sn	ASA_001_SN	ASA_001	ASA_001	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_002_SN	ASA_002	ASA_002	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_003_SN	ASA_003	ASA_003	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_004_SN	ASA_004	ASA_004	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_005_SN	ASA_005	ASA_005	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_006_SN	ASA_006	ASA_006	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_007_SN	ASA_007	ASA_007	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_008_SN	ASA_008	ASA_008	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_009_SN	ASA_009	ASA_009	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_010_SN	ASA_010	ASA_010	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_011_SN	ASA_011	ASA_011	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_012_SN	ASA_012	ASA_012	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_013_SN	ASA_013	ASA_013	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_014_SN	ASA_014	ASA_014	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_015_SN	ASA_015	ASA_015	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_016_SN	ASA_016	ASA_016	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_017_SN	ASA_017	ASA_017	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_018_SN	ASA_018	ASA_018	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_019_SN	ASA_019	ASA_019	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_020_SN	ASA_020	ASA_020	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_021_SN	ASA_021	ASA_021	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_022_SN	ASA_022	ASA_022	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_023_SN	ASA_023	ASA_023	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_024_SN	ASA_024	ASA_024	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_025_SN	ASA_025	ASA_025	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_026_SN	ASA_026	ASA_026	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_027_SN	ASA_027	ASA_027	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_028_SN	ASA_028	ASA_028	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_029_SN	ASA_029	ASA_029	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_030_SN	ASA_030	ASA_030	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_031_SN	ASA_031	ASA_031	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_032_SN	ASA_032	ASA_032	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_033_SN	ASA_033	ASA_033	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_034_SN	ASA_034	ASA_034	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_035_SN	ASA_035	ASA_035	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_036_SN	ASA_036	ASA_036	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_037_SN	ASA_037	ASA_037	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_038_SN	ASA_038	ASA_038	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_039_SN	ASA_039	ASA_039	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_040_SN	ASA_040	ASA_040	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_041_SN	ASA_041	ASA_041	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_042_SN	ASA_042	ASA_042	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_043_SN	ASA_043	ASA_043	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_044_SN	ASA_044	ASA_044	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_045_SN	ASA_045	ASA_045	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_046_SN	ASA_046	ASA_046	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_048_SN	ASA_048	ASA_048	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_049_SN	ASA_049	ASA_049	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_050_SN	ASA_050	ASA_050	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_101_SN	ASA_101	ASA_101	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_102_SN	ASA_102	ASA_102	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_103_SN	ASA_103	ASA_103	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_104_SN	ASA_104	ASA_104	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_105_SN	ASA_105	ASA_105	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_107_SN	ASA_107	ASA_107	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_108_SN	ASA_108	ASA_108	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_109_SN	ASA_109	ASA_109	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_110_SN	ASA_110	ASA_110	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_111_SN	ASA_111	ASA_111	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_112_SN	ASA_112	ASA_112	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_113_SN	ASA_113	ASA_113	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_114_SN	ASA_114	ASA_114	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_115_SN	ASA_115	ASA_115	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_116_SN	ASA_116	ASA_116	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_117_SN	ASA_117	ASA_117	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_118_SN	ASA_118	ASA_118	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_119_SN	ASA_119	ASA_119	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_120_SN	ASA_120	ASA_120	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_121_SN	ASA_121	ASA_121	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_122_SN	ASA_122	ASA_122	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_123_SN	ASA_123	ASA_123	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_124_SN	ASA_124	ASA_124	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_125_SN	ASA_125	ASA_125	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_126_SN	ASA_126	ASA_126	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_127_SN	ASA_127	ASA_127	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_128_SN	ASA_128	ASA_128	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_129_SN	ASA_129	ASA_129	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_130_SN	ASA_130	ASA_130	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_131_SN	ASA_131	ASA_131	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_132_SN	ASA_132	ASA_132	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_133_SN	ASA_133	ASA_133	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_134_SN	ASA_134	ASA_134	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_135_SN	ASA_135	ASA_135	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_136_SN	ASA_136	ASA_136	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_138_SN	ASA_138	ASA_138	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_139_SN	ASA_139	ASA_139	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_140_SN	ASA_140	ASA_140	donor_id	0	0	YES	main	Aerts 2022 PD atlas SN; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-sn	ASA_141_SN	ASA_141	ASA_141	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_142_SN	ASA_142	ASA_142	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_143_SN	ASA_143	ASA_143	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_144_SN	ASA_144	ASA_144	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_145_SN	ASA_145	ASA_145	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_146_SN	ASA_146	ASA_146	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_147_SN	ASA_147	ASA_147	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_148_SN	ASA_148	ASA_148	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_149_SN	ASA_149	ASA_149	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_150_SN	ASA_150	ASA_150	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_151_SN	ASA_151	ASA_151	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_152_SN	ASA_152	ASA_152	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_153_SN	ASA_153	ASA_153	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_154_SN	ASA_154	ASA_154	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_155_SN	ASA_155	ASA_155	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_156_SN	ASA_156	ASA_156	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_157_SN	ASA_157	ASA_157	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_158_SN	ASA_158	ASA_158	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_159_SN	ASA_159	ASA_159	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_160_SN	ASA_160	ASA_160	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_161_SN	ASA_161	ASA_161	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_162_SN	ASA_162	ASA_162	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_163_SN	ASA_163	ASA_163	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_164_SN	ASA_164	ASA_164	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_165_SN	ASA_165	ASA_165	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_166_SN	ASA_166	ASA_166	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_167_SN	ASA_167	ASA_167	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_168_SN	ASA_168	ASA_168	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_169_SN	ASA_169	ASA_169	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_170_SN	ASA_170	ASA_170	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_171_SN	ASA_171	ASA_171	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_172_SN	ASA_172	ASA_172	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_173_SN	ASA_173	ASA_173	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_174_SN	ASA_174	ASA_174	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_175_SN	ASA_175	ASA_175	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_176_SN	ASA_176	ASA_176	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_177_SN	ASA_177	ASA_177	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_178_SN	ASA_178	ASA_178	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_179_SN	ASA_179	ASA_179	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_180_SN	ASA_180	ASA_180	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_181_SN	ASA_181	ASA_181	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_182_SN	ASA_182	ASA_182	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_183_SN	ASA_183	ASA_183	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_184_SN	ASA_184	ASA_184	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_185_SN	ASA_185	ASA_185	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_186_SN	ASA_186	ASA_186	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_187_SN	ASA_187	ASA_187	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_188_SN	ASA_188	ASA_188	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_189_SN	ASA_189	ASA_189	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	ASA_190_SN	ASA_190	ASA_190	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	doublet_SN	doublet	doublet	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-sn	unassigned_SN	unassigned	unassigned	donor_id	0	0	NO	main	Aerts 2022 PD atlas SN; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_001_CC	ASA_001	ASA_001	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_002_CC	ASA_002	ASA_002	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_003_CC	ASA_003	ASA_003	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_004_CC	ASA_004	ASA_004	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_005_CC	ASA_005	ASA_005	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_006_CC	ASA_006	ASA_006	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_007_CC	ASA_007	ASA_007	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_008_CC	ASA_008	ASA_008	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_009_CC	ASA_009	ASA_009	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_010_CC	ASA_010	ASA_010	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_011_CC	ASA_011	ASA_011	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_012_CC	ASA_012	ASA_012	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_013_CC	ASA_013	ASA_013	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_014_CC	ASA_014	ASA_014	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_015_CC	ASA_015	ASA_015	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_016_CC	ASA_016	ASA_016	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_017_CC	ASA_017	ASA_017	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_018_CC	ASA_018	ASA_018	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_019_CC	ASA_019	ASA_019	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_020_CC	ASA_020	ASA_020	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_021_CC	ASA_021	ASA_021	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_022_CC	ASA_022	ASA_022	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_023_CC	ASA_023	ASA_023	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_024_CC	ASA_024	ASA_024	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_025_CC	ASA_025	ASA_025	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_026_CC	ASA_026	ASA_026	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_027_CC	ASA_027	ASA_027	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_028_CC	ASA_028	ASA_028	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_029_CC	ASA_029	ASA_029	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_030_CC	ASA_030	ASA_030	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_031_CC	ASA_031	ASA_031	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_032_CC	ASA_032	ASA_032	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_033_CC	ASA_033	ASA_033	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_034_CC	ASA_034	ASA_034	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_035_CC	ASA_035	ASA_035	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_036_CC	ASA_036	ASA_036	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_037_CC	ASA_037	ASA_037	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_038_CC	ASA_038	ASA_038	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_039_CC	ASA_039	ASA_039	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_040_CC	ASA_040	ASA_040	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_041_CC	ASA_041	ASA_041	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_042_CC	ASA_042	ASA_042	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_043_CC	ASA_043	ASA_043	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_044_CC	ASA_044	ASA_044	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_045_CC	ASA_045	ASA_045	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_046_CC	ASA_046	ASA_046	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_048_CC	ASA_048	ASA_048	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_049_CC	ASA_049	ASA_049	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_050_CC	ASA_050	ASA_050	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_051_CC	ASA_051	ASA_051	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_052_CC	ASA_052	ASA_052	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_053_CC	ASA_053	ASA_053	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_054_CC	ASA_054	ASA_054	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_055_CC	ASA_055	ASA_055	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_056_CC	ASA_056	ASA_056	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_057_CC	ASA_057	ASA_057	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_058_CC	ASA_058	ASA_058	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_059_CC	ASA_059	ASA_059	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_060_CC	ASA_060	ASA_060	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_061_CC	ASA_061	ASA_061	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_062_CC	ASA_062	ASA_062	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_063_CC	ASA_063	ASA_063	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_064_CC	ASA_064	ASA_064	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_065_CC	ASA_065	ASA_065	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_066_CC	ASA_066	ASA_066	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_067_CC	ASA_067	ASA_067	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_068_CC	ASA_068	ASA_068	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_069_CC	ASA_069	ASA_069	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_070_CC	ASA_070	ASA_070	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_071_CC	ASA_071	ASA_071	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_072_CC	ASA_072	ASA_072	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_073_CC	ASA_073	ASA_073	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_074_CC	ASA_074	ASA_074	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_075_CC	ASA_075	ASA_075	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_076_CC	ASA_076	ASA_076	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_077_CC	ASA_077	ASA_077	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_078_CC	ASA_078	ASA_078	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_079_CC	ASA_079	ASA_079	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_080_CC	ASA_080	ASA_080	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_081_CC	ASA_081	ASA_081	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_082_CC	ASA_082	ASA_082	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_083_CC	ASA_083	ASA_083	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_084_CC	ASA_084	ASA_084	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_085_CC	ASA_085	ASA_085	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_086_CC	ASA_086	ASA_086	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_087_CC	ASA_087	ASA_087	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_088_CC	ASA_088	ASA_088	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_089_CC	ASA_089	ASA_089	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_090_CC	ASA_090	ASA_090	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_091_CC	ASA_091	ASA_091	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_092_CC	ASA_092	ASA_092	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_093_CC	ASA_093	ASA_093	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_094_CC	ASA_094	ASA_094	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_095_CC	ASA_095	ASA_095	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_096_CC	ASA_096	ASA_096	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_097_CC	ASA_097	ASA_097	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_098_CC	ASA_098	ASA_098	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_099_CC	ASA_099	ASA_099	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_100_CC	ASA_100	ASA_100	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_101_CC	ASA_101	ASA_101	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_102_CC	ASA_102	ASA_102	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_103_CC	ASA_103	ASA_103	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_104_CC	ASA_104	ASA_104	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_106_CC	ASA_106	ASA_106	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_107_CC	ASA_107	ASA_107	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_108_CC	ASA_108	ASA_108	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_109_CC	ASA_109	ASA_109	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_110_CC	ASA_110	ASA_110	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_111_CC	ASA_111	ASA_111	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_112_CC	ASA_112	ASA_112	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_113_CC	ASA_113	ASA_113	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_114_CC	ASA_114	ASA_114	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_115_CC	ASA_115	ASA_115	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_116_CC	ASA_116	ASA_116	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_117_CC	ASA_117	ASA_117	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_118_CC	ASA_118	ASA_118	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_119_CC	ASA_119	ASA_119	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_120_CC	ASA_120	ASA_120	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_121_CC	ASA_121	ASA_121	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_122_CC	ASA_122	ASA_122	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_123_CC	ASA_123	ASA_123	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_124_CC	ASA_124	ASA_124	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_125_CC	ASA_125	ASA_125	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_126_CC	ASA_126	ASA_126	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_127_CC	ASA_127	ASA_127	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_128_CC	ASA_128	ASA_128	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_129_CC	ASA_129	ASA_129	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_130_CC	ASA_130	ASA_130	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_131_CC	ASA_131	ASA_131	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_132_CC	ASA_132	ASA_132	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_133_CC	ASA_133	ASA_133	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_134_CC	ASA_134	ASA_134	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_135_CC	ASA_135	ASA_135	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_136_CC	ASA_136	ASA_136	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_138_CC	ASA_138	ASA_138	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_139_CC	ASA_139	ASA_139	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_140_CC	ASA_140	ASA_140	donor_id	0	0	YES	main	Aerts 2022 PD atlas CC; donor_status=CN → pd_control (main)	2026-12-08
+zen-19-aerts-pd-cc	ASA_141_CC	ASA_141	ASA_141	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_142_CC	ASA_142	ASA_142	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_143_CC	ASA_143	ASA_143	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_144_CC	ASA_144	ASA_144	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_145_CC	ASA_145	ASA_145	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_146_CC	ASA_146	ASA_146	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_147_CC	ASA_147	ASA_147	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_148_CC	ASA_148	ASA_148	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_149_CC	ASA_149	ASA_149	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_150_CC	ASA_150	ASA_150	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_151_CC	ASA_151	ASA_151	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_152_CC	ASA_152	ASA_152	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_153_CC	ASA_153	ASA_153	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_154_CC	ASA_154	ASA_154	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_155_CC	ASA_155	ASA_155	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_156_CC	ASA_156	ASA_156	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_157_CC	ASA_157	ASA_157	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_158_CC	ASA_158	ASA_158	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_159_CC	ASA_159	ASA_159	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_160_CC	ASA_160	ASA_160	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_161_CC	ASA_161	ASA_161	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_162_CC	ASA_162	ASA_162	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_163_CC	ASA_163	ASA_163	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_164_CC	ASA_164	ASA_164	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_165_CC	ASA_165	ASA_165	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_166_CC	ASA_166	ASA_166	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_167_CC	ASA_167	ASA_167	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_168_CC	ASA_168	ASA_168	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_169_CC	ASA_169	ASA_169	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_170_CC	ASA_170	ASA_170	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_171_CC	ASA_171	ASA_171	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_172_CC	ASA_172	ASA_172	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_173_CC	ASA_173	ASA_173	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_174_CC	ASA_174	ASA_174	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_175_CC	ASA_175	ASA_175	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_176_CC	ASA_176	ASA_176	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_177_CC	ASA_177	ASA_177	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_178_CC	ASA_178	ASA_178	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_179_CC	ASA_179	ASA_179	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_180_CC	ASA_180	ASA_180	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_181_CC	ASA_181	ASA_181	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_182_CC	ASA_182	ASA_182	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_183_CC	ASA_183	ASA_183	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_184_CC	ASA_184	ASA_184	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_185_CC	ASA_185	ASA_185	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_186_CC	ASA_186	ASA_186	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_187_CC	ASA_187	ASA_187	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_188_CC	ASA_188	ASA_188	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_189_CC	ASA_189	ASA_189	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	ASA_190_CC	ASA_190	ASA_190	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	doublet_CC	doublet	doublet	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	unassigned_CC	unassigned	unassigned	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+zen-19-aerts-pd-cc	nan_CC	nan	nan	donor_id	0	0	NO	main	Aerts 2022 PD atlas CC; donor_status=PD/Other → EXCLUDE	2026-12-08
+cxg-2-veiga-adolescent-atac	G168	G168	G168	donor_id	0	0	YES	main	Veiga peds epilepsy surgical; histologically normal; epilepsy sub-atlas track (not main brain)	2026-12-08
+cxg-2-veiga-adolescent-atac	G249	G249	G249	donor_id	0	0	YES	main	Veiga peds epilepsy surgical; histologically normal; epilepsy sub-atlas track (not main brain)	2026-12-08
+cxg-2-veiga-adolescent-atac	G228	G228	G228	donor_id	0	0	YES	main	Veiga peds epilepsy surgical; histologically normal; epilepsy sub-atlas track (not main brain)	2026-12-08
+cxg-2-veiga-adolescent-atac	G243	G243	G243	donor_id	0	0	YES	main	Veiga peds epilepsy surgical; histologically normal; epilepsy sub-atlas track (not main brain)	2026-12-08
+cxg-2-veiga-adolescent-atac	G206	G206	G206	donor_id	0	0	YES	main	Veiga peds epilepsy surgical; histologically normal; epilepsy sub-atlas track (not main brain)	2026-12-08
+geo-GSE300782	Donor_2_lumbar_1	Donor_2_lumbar_1	Donor_2_lumbar_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_2_lumbar_2	Donor_2_lumbar_2	Donor_2_lumbar_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_2_lumbar_3	Donor_2_lumbar_3	Donor_2_lumbar_3	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_2_lumbar_4	Donor_2_lumbar_4	Donor_2_lumbar_4	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_3_thoracic_1	Donor_3_thoracic_1	Donor_3_thoracic_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_3_thoracic_2	Donor_3_thoracic_2	Donor_3_thoracic_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_3_thoracic_3	Donor_3_thoracic_3	Donor_3_thoracic_3	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_3_thoracic_4	Donor_3_thoracic_4	Donor_3_thoracic_4	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_4_lumbar_1	Donor_4_lumbar_1	Donor_4_lumbar_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_4_lumbar_2	Donor_4_lumbar_2	Donor_4_lumbar_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_4_thoracic_1	Donor_4_thoracic_1	Donor_4_thoracic_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_4_thoracic_2	Donor_4_thoracic_2	Donor_4_thoracic_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_5_lumbar_1	Donor_5_lumbar_1	Donor_5_lumbar_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_5_lumbar_2	Donor_5_lumbar_2	Donor_5_lumbar_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_5_thoracic_1	Donor_5_thoracic_1	Donor_5_thoracic_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_5_thoracic_2	Donor_5_thoracic_2	Donor_5_thoracic_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_6_lumbar_1	Donor_6_lumbar_1	Donor_6_lumbar_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_6_lumbar_2	Donor_6_lumbar_2	Donor_6_lumbar_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); lumbar segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_6_thoracic_1	Donor_6_thoracic_1	Donor_6_thoracic_1	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE300782	Donor_6_thoracic_2	Donor_6_thoracic_2	Donor_6_thoracic_2	donor_id	0	0	YES	spinal_cord_lumbar	Rizvi 2026 spinal cord ATAC (PMID 41687613); thoracic segment; spinal_cord track (not main brain)	2026-12-08
+geo-GSE277313	BTRC_102	BTRC_102	BTRC_102	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_103	BTRC_103	BTRC_103	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_104	BTRC_104	BTRC_104	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_105	BTRC_105	BTRC_105	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_106	BTRC_106	BTRC_106	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_107	BTRC_107	BTRC_107	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_11	BTRC_11	BTRC_11	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_112	BTRC_112	BTRC_112	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_115	BTRC_115	BTRC_115	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_116	BTRC_116	BTRC_116	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_12	BTRC_12	BTRC_12	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_121	BTRC_121	BTRC_121	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_123	BTRC_123	BTRC_123	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_124	BTRC_124	BTRC_124	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_125	BTRC_125	BTRC_125	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_127	BTRC_127	BTRC_127	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_128	BTRC_128	BTRC_128	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_131	BTRC_131	BTRC_131	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_132	BTRC_132	BTRC_132	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_134	BTRC_134	BTRC_134	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_136	BTRC_136	BTRC_136	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_137	BTRC_137	BTRC_137	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_139	BTRC_139	BTRC_139	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_142	BTRC_142	BTRC_142	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_143	BTRC_143	BTRC_143	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_145	BTRC_145	BTRC_145	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_146	BTRC_146	BTRC_146	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_147	BTRC_147	BTRC_147	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_148	BTRC_148	BTRC_148	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_149	BTRC_149	BTRC_149	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_150	BTRC_150	BTRC_150	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_158	BTRC_158	BTRC_158	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_159	BTRC_159	BTRC_159	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_16	BTRC_16	BTRC_16	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_161	BTRC_161	BTRC_161	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_162	BTRC_162	BTRC_162	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_163	BTRC_163	BTRC_163	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_164	BTRC_164	BTRC_164	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_167	BTRC_167	BTRC_167	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_168	BTRC_168	BTRC_168	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_169	BTRC_169	BTRC_169	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_17	BTRC_17	BTRC_17	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_170	BTRC_170	BTRC_170	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_171	BTRC_171	BTRC_171	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_172	BTRC_172	BTRC_172	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_173	BTRC_173	BTRC_173	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_174	BTRC_174	BTRC_174	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_176	BTRC_176	BTRC_176	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_179	BTRC_179	BTRC_179	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_18	BTRC_18	BTRC_18	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_180	BTRC_180	BTRC_180	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_182	BTRC_182	BTRC_182	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_183	BTRC_183	BTRC_183	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_190	BTRC_190	BTRC_190	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_191	BTRC_191	BTRC_191	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_193	BTRC_193	BTRC_193	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_195	BTRC_195	BTRC_195	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_196	BTRC_196	BTRC_196	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_197	BTRC_197	BTRC_197	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_198	BTRC_198	BTRC_198	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_2	BTRC_2	BTRC_2	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_20	BTRC_20	BTRC_20	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_201	BTRC_201	BTRC_201	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_204	BTRC_204	BTRC_204	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_205	BTRC_205	BTRC_205	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_207	BTRC_207	BTRC_207	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_21	BTRC_21	BTRC_21	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_210	BTRC_210	BTRC_210	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_211	BTRC_211	BTRC_211	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_212	BTRC_212	BTRC_212	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_214	BTRC_214	BTRC_214	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_215	BTRC_215	BTRC_215	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_216	BTRC_216	BTRC_216	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_218	BTRC_218	BTRC_218	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_219	BTRC_219	BTRC_219	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_220	BTRC_220	BTRC_220	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_221	BTRC_221	BTRC_221	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_223	BTRC_223	BTRC_223	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_225	BTRC_225	BTRC_225	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_227	BTRC_227	BTRC_227	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_228	BTRC_228	BTRC_228	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_230	BTRC_230	BTRC_230	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_231	BTRC_231	BTRC_231	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_232	BTRC_232	BTRC_232	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_234	BTRC_234	BTRC_234	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_235	BTRC_235	BTRC_235	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_24	BTRC_24	BTRC_24	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_241	BTRC_241	BTRC_241	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_242	BTRC_242	BTRC_242	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_245	BTRC_245	BTRC_245	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_251	BTRC_251	BTRC_251	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_256	BTRC_256	BTRC_256	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_258	BTRC_258	BTRC_258	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_259	BTRC_259	BTRC_259	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_26	BTRC_26	BTRC_26	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_261	BTRC_261	BTRC_261	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_262	BTRC_262	BTRC_262	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_264	BTRC_264	BTRC_264	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_266	BTRC_266	BTRC_266	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_267	BTRC_267	BTRC_267	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_269	BTRC_269	BTRC_269	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_27	BTRC_27	BTRC_27	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_272	BTRC_272	BTRC_272	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_273	BTRC_273	BTRC_273	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_274	BTRC_274	BTRC_274	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_276	BTRC_276	BTRC_276	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_28	BTRC_28	BTRC_28	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_280	BTRC_280	BTRC_280	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_281	BTRC_281	BTRC_281	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_282	BTRC_282	BTRC_282	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_284	BTRC_284	BTRC_284	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_289	BTRC_289	BTRC_289	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_29	BTRC_29	BTRC_29	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_291	BTRC_291	BTRC_291	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_295	BTRC_295	BTRC_295	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_299	BTRC_299	BTRC_299	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_3	BTRC_3	BTRC_3	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_30	BTRC_30	BTRC_30	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_302	BTRC_302	BTRC_302	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_303	BTRC_303	BTRC_303	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_304	BTRC_304	BTRC_304	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_309	BTRC_309	BTRC_309	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_311	BTRC_311	BTRC_311	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_313	BTRC_313	BTRC_313	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_318	BTRC_318	BTRC_318	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_321	BTRC_321	BTRC_321	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_326	BTRC_326	BTRC_326	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_33	BTRC_33	BTRC_33	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_34	BTRC_34	BTRC_34	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_35	BTRC_35	BTRC_35	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_41	BTRC_41	BTRC_41	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_42	BTRC_42	BTRC_42	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_44	BTRC_44	BTRC_44	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_45	BTRC_45	BTRC_45	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_47	BTRC_47	BTRC_47	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_5	BTRC_5	BTRC_5	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_51	BTRC_51	BTRC_51	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_53	BTRC_53	BTRC_53	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_54	BTRC_54	BTRC_54	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_57	BTRC_57	BTRC_57	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_58	BTRC_58	BTRC_58	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_6	BTRC_6	BTRC_6	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_69	BTRC_69	BTRC_69	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_7	BTRC_7	BTRC_7	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_71	BTRC_71	BTRC_71	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_72	BTRC_72	BTRC_72	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_76	BTRC_76	BTRC_76	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_79	BTRC_79	BTRC_79	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_83	BTRC_83	BTRC_83	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_85	BTRC_85	BTRC_85	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_86	BTRC_86	BTRC_86	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_87	BTRC_87	BTRC_87	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_89	BTRC_89	BTRC_89	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_9	BTRC_9	BTRC_9	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_92	BTRC_92	BTRC_92	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_93	BTRC_93	BTRC_93	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_95	BTRC_95	BTRC_95	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_96	BTRC_96	BTRC_96	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_97	BTRC_97	BTRC_97	donor_id	0	0	NO	main	Girgenti AUD caudate — AUD case → EXCLUDE	2026-12-08
+geo-GSE277313	BTRC_98	BTRC_98	BTRC_98	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE277313	BTRC_99	BTRC_99	BTRC_99	donor_id	0	0	YES	main	Girgenti AUD caudate — matched control; psychiatric_control (main)	2026-12-08
+geo-GSE331288	GSM9743287_S17	GSM9743287_S17	GSM9743287_S17	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	GSM9743288_S19	GSM9743288_S19	GSM9743288_S19	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	GSM9743289_S9	GSM9743289_S9	GSM9743289_S9	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	GSM9743290_S10	GSM9743290_S10	GSM9743290_S10	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	GSM9743291_S21	GSM9743291_S21	GSM9743291_S21	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	GSM9743292_S22	GSM9743292_S22	GSM9743292_S22	donor_id	0	0	NO	organoid_crispri	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G1	G1	G1	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G2	G2	G2	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G3	G3	G3	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G4	G4	G4	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G5	G5	G5	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G6	G6	G6	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G7	G7	G7	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G8	G8	G8	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G9	G9	G9	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G10	G10	G10	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G11	G11	G11	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G12	G12	G12	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G13	G13	G13	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G14	G14	G14	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G15	G15	G15	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE331288	G16	G16	G16	donor_id	0	0	NO	main	Cheng 2026 cerebellum: AD/ADRD/intermed-ADNC EXCLUDE per policy	2026-12-08
+geo-GSE331288	G18	G18	G18	donor_id	0	0	YES	main	Cheng 2026 cerebellum: incl per policy	2026-12-08
+geo-GSE214979	UNRESOLVED_22	UNRESOLVED_22	UNRESOLVED_22	donor_id	1906	1906	NO	main	barcode suffix -22 observed; not in 20-sample GEO deposit; EXCLUDE pending author clarification	2026-12-08
+geo-GSE214979	UNRESOLVED_23	UNRESOLVED_23	UNRESOLVED_23	donor_id	5428	5428	NO	main	barcode suffix -23 observed; not in 20-sample GEO deposit; EXCLUDE pending author clarification	2026-12-08
+geo-GSE214979	UNRESOLVED_21	UNRESOLVED_21	UNRESOLVED_21	donor_id	45540	45540	NO	main	barcode suffix -21 observed; not in 20-sample GEO deposit; EXCLUDE pending author clarification	2026-12-08
+geo-GSE214979	3329	3329	3329	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 6); APOE E3/E3;	2026-12-08
+geo-GSE214979	4482	4482	4482	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 5); APOE E4/E4;	2026-12-08
+geo-GSE214979	4313	4313	4313	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 4); APOE E4/E4;	2026-12-08
+geo-GSE214979	4305	4305	4305	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 5); APOE E3/E4;	2026-12-08
+geo-GSE214979	4443	4443	4443	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 5); APOE E3/E4;	2026-12-08
+geo-GSE214979	4627	4627	4627	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 5); APOE E3/E4;	2026-12-08
+geo-GSE214979	4481	4481	4481	donor_id	0	0	NO	main	AD case: policy filter (Anderson/Rizzardi 2023 Table S1); Anderson/Rizzardi 2023 DLPFC (PMID 36950385); Alzheimer's (Braak 5); APOE E4/E4;	2026-12-08
