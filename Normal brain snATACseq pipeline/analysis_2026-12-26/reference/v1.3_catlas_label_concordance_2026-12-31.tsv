@@ -1,0 +1,17 @@
+class	n_author_labeled_cells	n_concordant	precision
+Astrocyte	17310	16417	0.948
+Oligodendrocyte	58601	58462	0.998
+OPC	13626	10795	0.792
+Microglia	15837	14965	0.945
+Excitatory	60335	56887	0.943
+Inhibitory	26794	25547	0.953
+# Reference cohorts used (author-labeled, aggregated):
+#   cxg-2-veiga-adolescent-atac  (n_author_labeled = 70,932)
+#   geo-GSE174367                (n_author_labeled = 31,073)
+#   geo-GSE214979                (n_author_labeled = 52,081)
+#   sea-ad                       (n_author_labeled = 39,876)
+# Total n_author_labeled cells across cohorts: 193,962
+# Cells within the 6-class target set: 192,503
+# Computed 2026-12-31 against nb_v1.1_rebuild_2026-12-11 labeled h5ads
+# Label source: obs.catlas_label_v2 (CATLAS-centroid argmax with per-cohort null-calibrated floor)
+# Ground truth: obs.major_class_author (author-provided per-cell label, where != Unclassified and non-empty)

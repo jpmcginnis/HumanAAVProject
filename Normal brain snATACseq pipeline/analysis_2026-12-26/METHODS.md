@@ -1,5 +1,7 @@
 # METHODS — Harmonized Human Normal Brain Chromatin Accessibility Atlas v1.2
 
+> **Authoritative v1.3 Methods:** see [`METHODS_v13.md`](METHODS_v13.md) (matches the manuscript). v1.3 changed the peak axis (2.60M → 1.66M peaks after Aerts T2T→GRCh38 liftover), moved Aerts ingest from fragment-mode to matrix-mode, added a bounded dopaminergic score, and tightened the adult denominator floor from n_eval ≥ 10 to n_eval ≥ 25. This v1.2 document is preserved for historical traceability only and contains numbers superseded by v1.3.
+
 **Build date:** 2026-12-25 (scoring v2026-12-25-strength-wn-v2-zero-aware; DENOM_EXCLUDE={Unclassified, Neuron_other}; adult n_eval ≥ 10).
 **Target application:** AAV enhancer discovery across human-brain cell types.
 
